@@ -1,0 +1,163 @@
+/*  
+
+.section-server {
+  padding: 4rem 2rem;
+  background:black;
+}
+
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.main-heading {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 3rem;
+  color:whitesmoke;
+}
+
+
+.grid-three-cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+
+.card {
+  background:black;
+  border: 2px solid white; 
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px white(0, 0, 0, 0.12);
+}
+
+
+.card-image {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.card-image img {
+  border-radius: 12px;
+  max-width: 100%;
+  height: auto;
+}
+
+
+.card-details {
+  text-align: center;
+}
+
+.card-details h2 {
+  font-size: 1.5rem;
+  margin: 1rem 0;
+  color:white;
+}
+
+.card-details p {
+  font-size: 1rem;
+  color:white;
+}
+
+
+.grid-two-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  color:white;
+} 
+
+ */
+.section-server {
+  padding: 4rem 2rem;
+  background: black;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.main-heading {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 3rem;
+  color: whitesmoke;
+}
+
+.grid-three-cols {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 cards in one row */
+  gap: 2rem;
+  align-items: stretch; /* equal height maintain karega */
+}
+
+.card {
+  background: black;
+  border: 2px solid white;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* content ko evenly spread karega */
+  height: 100%; /* grid ke andar full height le */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(255, 255, 255, 0.2);
+}
+
+.card-image {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.card-image img {
+  border-radius: 12px;
+  max-width: 100%;
+  height: auto;
+}
+
+.card-details {
+  text-align: center;
+  flex-grow: 1; /* text part ko grow karne de taki equal height rahe */
+}
+
+.card-details h2 {
+  font-size: 1.5rem;
+  margin: 1rem 0;
+  color: white;
+}
+
+.card-details p {
+  font-size: 1rem;
+  color: white;
+}
+
+.grid-two-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  color: white;
+}

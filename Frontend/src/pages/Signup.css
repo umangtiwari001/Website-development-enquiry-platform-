@@ -1,0 +1,99 @@
+/* Container & Grid */
+.container {
+  max-width: 140rem;
+  margin: 0 auto;
+  padding: 4rem 2.4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.grid-two-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* Registration Section */
+.section-registration {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-color: #000;  /* Black background */
+  color: #fff;
+}
+
+/* Image */
+.registration-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 1rem;
+}
+
+/* Registration Form */
+.registration-form {
+  background: #111;         /* dark card */
+  padding: 2rem;
+  border: 1px solid #646cff; /* blue border */
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  color: #fff;
+}
+
+.registration-form h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+/* Form Fields */
+.registration-form label {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.registration-form input {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.6rem;
+  border-radius: 0.5rem;
+  border: 1px solid #646cff;
+  background: #000;
+  color: #fff;
+}
+
+.registration-form input:focus {
+  outline: none;
+  border-color: #99b9ff; /* light blue on focus */
+}
+
+/* Button */
+.registration-form button {
+  background: #646cff;
+  color: #fff;
+  padding: 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1.6rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.registration-form button:hover {
+  background: #4a54e1;  /* darker blue on hover */
+}
+
+/* Responsive */
+@media screen and (max-width: 900px) {
+  .grid-two-cols {
+    grid-template-columns: 1fr;
+  }
+
+  .registration-image {
+    display: none; /* hide image on mobile */
+  }
+}
